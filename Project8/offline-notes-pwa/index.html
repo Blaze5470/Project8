@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#2563eb">
+  <title>Offline Notes</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Offline Notes</h1>
+      <p>Your notes, available anywhere.</p>
+      <p id="status" aria-live="polite">Checking connection...</p>
+    </header>
+    <section class="editor">
+      <label for="note">Write a note</label>
+      <textarea id="note" placeholder="Type your note here..."></textarea>
+      <button id="save">Save Note</button>
+      <button id="install" hidden>Install App</button>
+      <p id="message" aria-live="polite"></p>
+    </section>
+    <section>
+      <h2>Saved Notes</h2>
+      <ul id="notes"></ul>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
